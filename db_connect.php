@@ -1,0 +1,6 @@
+<?php
+$users = [
+    'admin' => 'admin123',
+    'user'  => 'user123'
+];
+?>
